@@ -1,0 +1,26 @@
+{
+  "name": "hyakunin-isshu",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "100 famous Japanese waka poems — quiz with voice playback via Web Speech API.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/tsconfig": "^0.7.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5",
+    "vue-tsc": "^2.1.10"
+  },
+  "license": "MIT"
+}
