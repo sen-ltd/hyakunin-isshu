@@ -62,3 +62,10 @@ Each entry in `src/data/poems.ts` is:
 ## License
 
 MIT. See `LICENSE`.
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/hyakunin-isshu/
+- 📝 dev.to: https://dev.to/sendotltd/i-built-a-japanese-poetry-quiz-and-the-web-speech-api-showed-me-its-teeth-3bce
+<!-- /sen-publish:links -->
